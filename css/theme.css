@@ -1,0 +1,55 @@
+/* Adi Sibony · piano */
+:root {
+  --bg: #f6f1e7; --fg: #141414; --muted: #6b6459; --line: rgba(20, 20, 20, .13);
+  --accent: #a3242b; --on-accent: #fff; --ivory: #fffdf6;
+  --display: "Bellefair", serif; --display-weight: 400; --text: "Assistant", system-ui, sans-serif;
+  --radius: 999px; --radius-lg: 4px; --map-filter: sepia(.25) grayscale(.5);
+}
+.brand { font-size: 26px; }
+
+.hero { height: 260vh; }
+.hero__stage { position: sticky; top: 0; height: 100svh; overflow: hidden; display: grid; grid-template-rows: 1fr auto auto; padding-top: 80px; }
+.hero__copy { align-self: center; padding: 0 var(--pad); max-width: 900px; }
+.hero h1 { font-family: var(--display); font-weight: 400; font-size: clamp(64px, 10vw, 168px); line-height: .9; }
+.hero__copy p { margin-top: 18px; font-size: clamp(17px, 1.6vw, 22px); color: var(--muted); max-width: 40ch; }
+.hero__copy .btn { margin-top: 26px; }
+.hero__note { position: absolute; top: 96px; left: var(--pad); font-size: 13px; color: var(--muted); opacity: calc(1 - var(--p, 0) * 5); }
+
+.staff { width: 100%; height: clamp(90px, 14vh, 150px); margin-bottom: 18px; overflow: visible; }
+.staff__lines line { stroke: rgba(20,20,20,.35); stroke-width: 1.2; vector-effect: non-scaling-stroke; }
+.note { fill: var(--fg); transition: opacity .25s, transform .35s var(--ease); }
+.note line { stroke: var(--fg); stroke-width: 2.2; }
+.note.is-now ellipse { fill: var(--accent); }
+.note.is-now line { stroke: var(--accent); }
+.note.is-off { opacity: 0; transform: translateY(-12px); }
+
+.keys { position: relative; height: clamp(150px, 26vh, 250px); display: grid; grid-auto-flow: column; grid-auto-columns: 1fr; border-top: 10px solid var(--accent); background: #0c0c0c; padding: 0 2px 2px; direction: ltr; box-shadow: inset 0 6px 8px -4px rgba(0,0,0,.6); }
+.key { position: relative; background: linear-gradient(var(--ivory) 85%, #ece6d6); border-radius: 0 0 6px 6px; margin: 0 1px; transition: background .2s, box-shadow .2s; box-shadow: inset 0 -6px 0 #ddd5c2; }
+.key.is-down { background: linear-gradient(#f2e5c9 80%, #e7d6b1); box-shadow: inset 0 -2px 0 #ddd5c2, inset 0 0 0 999px rgba(163,36,43,.08); }
+.key i { position: absolute; z-index: 2; top: 0; right: -32%; width: 58%; height: 62%; background: linear-gradient(90deg, #1c1c1c, #333 45%, #111); border-radius: 0 0 4px 4px; box-shadow: inset 0 -5px 0 #000, 0 3px 4px rgba(0,0,0,.4); }
+.key b { position: absolute; bottom: 14px; inset-inline: 0; text-align: center; font: 600 12px var(--text); color: #9b927f; opacity: 0; transition: opacity .2s; }
+.key.is-down b { opacity: 1; color: var(--accent); }
+
+.lessons__grid { display: grid; grid-template-columns: 1.3fr 1fr; gap: 6vw; margin-top: 40px; align-items: start; }
+.lessons__grid .lead { margin-top: 0; font-size: clamp(19px, 1.8vw, 24px); color: var(--fg); line-height: 1.7; }
+.lessons__facts div { padding: 16px 0; border-top: 1px solid var(--line); }
+.lessons__facts dt { font-size: 14px; color: var(--muted); }
+.lessons__facts dd { font-size: 19px; font-weight: 600; }
+
+.reviews { background: var(--fg); color: var(--bg); --muted: #b3ab9c; --line: rgba(246,241,231,.18); }
+.themes { list-style: none; display: grid; grid-template-columns: repeat(3, 1fr); gap: 34px; margin-top: 56px; }
+.themes li { border-top: 1px solid var(--line); padding-top: 20px; color: #d8d1c2; font-size: 17px; }
+.themes span { display: block; font-family: var(--display); font-size: clamp(30px, 3vw, 44px); color: var(--bg); margin-bottom: 8px; }
+.contact__phone { display: inline-block; margin-top: 18px; font-family: var(--display); font-size: clamp(44px, 7vw, 100px); color: var(--accent); }
+.facts a { border-bottom: 1.5px solid currentColor; }
+
+@media (max-width: 860px) { .lessons__grid, .themes { grid-template-columns: 1fr; } }
+@media (max-width: 760px) {
+  .hero { height: 220vh; }
+  .hero h1 { font-size: 19vw; }
+  .hero__copy p { font-size: 16px; }
+  .keys { height: 20vh; margin-bottom: 56px; }
+  .key b { display: none; }
+  .hero__note { display: none; }
+}
+@media (prefers-reduced-motion: reduce) { .hero { height: auto; } .hero__stage { position: relative; min-height: 100svh; } }
