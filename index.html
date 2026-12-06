@@ -4,7 +4,7 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
   <title>עדי סיבוני | מורה לפסנתר במודיעין</title>
-  <meta name="description" content="עדי סיבוני, מורה לפסנתר במודיעין. שיעורים פרטיים בקצב של כל תלמיד. 5.0 בגוגל מ-28 ביקורות." />
+  <meta name="description" content="עדי סיבוני, מורה לפסנתר במודיעין. שיעורים פרטיים לילדים, נוער ומבוגרים, בקצב של כל תלמיד. 5.0 בגוגל מ-28 ביקורות." />
   <meta name="robots" content="noindex, nofollow" />
   <meta name="theme-color" content="#f6f1e7" />
   <link rel="icon" href="favicon.svg?v=1" type="image/svg+xml" />
@@ -12,10 +12,13 @@
   <link rel="apple-touch-icon" href="apple-touch-icon.png?v=1" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="preconnect" href="https://images.unsplash.com" />
   <link href="https://fonts.googleapis.com/css2?family=Bellefair&family=Assistant:wght@400;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="vendor/lenis.css" />
   <link rel="stylesheet" href="css/base.css?v=1" />
-  <link rel="stylesheet" href="css/theme.css?v=1" />
+  <link rel="stylesheet" href="css/sections.css?v=1" />
+  <link rel="stylesheet" href="css/fx.css?v=1" />
+  <link rel="stylesheet" href="css/theme.css?v=2" />
   <script>document.documentElement.classList.add("js");</script>
   <script type="application/ld+json">
   {"@context":"https://schema.org","@type":"MusicSchool","name":"עדי סיבוני מורה לפסנתר","telephone":"+972-54-304-0042",
@@ -25,14 +28,22 @@
   </script>
 </head>
 <body>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="wa" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></symbol></svg>
+  <a class="wa-fab" href="https://wa.me/972543040042" target="_blank" rel="noopener" aria-label="שליחת הודעה לעדי בוואטסאפ"><svg class="wa-ico" aria-hidden="true"><use href="#wa"/></svg><span>וואטסאפ</span></a>
   <a class="skip" href="#main">דילוג לתוכן</a>
+  <div class="progress" aria-hidden="true"></div>
   <header class="nav" data-nav>
     <a class="brand" href="#top" aria-label="עדי סיבוני, לראש הדף">עדי סיבוני</a>
     <nav class="nav__links" aria-label="ניווט ראשי">
-      <a href="#lessons">השיעורים</a><a href="#reviews">הורים ותלמידים</a><a href="#contact">יצירת קשר</a>
+      <a href="#about">עדי</a><a href="#lessons">השיעורים</a><a href="#process">שיעור ראשון</a><a href="#reviews">הורים ותלמידים</a><a href="#faq">שאלות</a><a href="#contact">יצירת קשר</a>
     </nav>
     <a class="nav__call" href="tel:+972543040042"><bdi dir="ltr">054-304-0042</bdi></a>
+    <button class="burger" type="button" aria-expanded="false" aria-controls="mmenu" aria-label="תפריט" data-burger><i></i><i></i></button>
   </header>
+  <div class="mmenu" id="mmenu" data-mmenu>
+    <a href="#about">עדי</a><a href="#lessons">השיעורים</a><a href="#process">שיעור ראשון</a><a href="#reviews">הורים ותלמידים</a><a href="#faq">שאלות</a><a href="#contact">יצירת קשר</a>
+    <p><a href="tel:+972543040042"><bdi dir="ltr">054-304-0042</bdi></a></p>
+  </div>
 
   <main id="main">
     <section class="hero" id="top" data-hero aria-labelledby="hero-title">
@@ -40,7 +51,7 @@
         <div class="hero__copy">
           <h1 id="hero-title">עדי סיבוני</h1>
           <p>מורה לפסנתר במודיעין. שיעורים פרטיים בקצב של כל תלמיד, כדי שהנגינה תהיה משהו שמחכים לו.</p>
-          <a class="btn btn--solid" href="https://wa.me/972543040042">לתיאום שיעור ניסיון</a>
+          <a class="btn btn--wa" href="https://wa.me/972543040042" target="_blank" rel="noopener" data-magnetic><svg class="wa-ico" aria-hidden="true"><use href="#wa"/></svg>לתיאום שיעור ניסיון</a>
         </div>
         <svg class="staff" viewBox="0 0 1000 150" aria-hidden="true" data-staff>
           <g class="staff__lines"><line x1="0" y1="30" x2="1000" y2="30"/><line x1="0" y1="50" x2="1000" y2="50"/><line x1="0" y1="70" x2="1000" y2="70"/><line x1="0" y1="90" x2="1000" y2="90"/><line x1="0" y1="110" x2="1000" y2="110"/></g>
@@ -51,48 +62,210 @@
       </div>
     </section>
 
-    <section class="section lessons" id="lessons" aria-labelledby="lessons-title">
-      <h2 id="lessons-title" class="h2 reveal">שיעור שמותאם למי שיושב ליד הפסנתר</h2>
-      <div class="lessons__grid">
-        <p class="lead reveal">כל תלמיד לומד אחרת. יש מי שצריך יותר משחק, יש מי שרוצה להגיע מהר לשיר שהוא אוהב, ויש מי שצריך סבלנות. השיעור נבנה סביב התלמיד, ולא להפך.</p>
-        <dl class="lessons__facts reveal">
-          <div><dt>איפה</dt><dd>עמק איילון 54, מודיעין</dd></div>
-          <div><dt>מתי</dt><dd>ראשון עד חמישי, 12:00 עד 20:00</dd></div>
-          <div><dt>שיעור ראשון</dt><dd>מתאמים בוואטסאפ או בטלפון</dd></div>
-        </dl>
+    <div class="band" aria-hidden="true">
+      <div class="band__track">
+        <span>ילדים</span><i>♪</i><span>נוער</span><i>♩</i><span>מבוגרים</span><i>♫</i><span>קריאת תווים</span><i>♪</i><span>תאוריה</span><i>♩</i><span>שיעור ניסיון</span><i>♫</i>
+        <span>ילדים</span><i>♪</i><span>נוער</span><i>♩</i><span>מבוגרים</span><i>♫</i><span>קריאת תווים</span><i>♪</i><span>תאוריה</span><i>♩</i><span>שיעור ניסיון</span><i>♫</i>
+      </div>
+    </div>
+
+    <dl class="stats" aria-label="במספרים">
+      <div><dt>דירוג בגוגל</dt><dd data-count="5.0">5.0</dd></div>
+      <div><dt>ביקורות, כולן חמישה כוכבים</dt><dd data-count="28">28</dd></div>
+      <div><dt>ימי לימוד בשבוע, ראשון עד חמישי</dt><dd data-count="5">5</dd></div>
+      <div><dt>תלמיד אחד בכל שיעור</dt><dd>1:1</dd></div>
+    </dl>
+
+    <section class="section overture" aria-label="הגישה">
+      <p class="mvt reveal"><span>I</span>פתיחה</p>
+      <p class="overture__text" data-scrub>יש ילדים שצריכים יותר משחק, ויש כאלה שרוצים להגיע מהר לשיר שהם אוהבים. יש מבוגרים שתמיד חלמו לנגן, ובני נוער שנתקעו בתאוריה. השיעור נבנה סביב מי שיושב ליד הפסנתר, ולא להפך.</p>
+      <svg class="overture__staff" viewBox="0 0 1200 120" preserveAspectRatio="none" aria-hidden="true" data-draw>
+        <path d="M0 20 H1200"/><path d="M0 40 H1200"/><path d="M0 60 H1200"/><path d="M0 80 H1200"/><path d="M0 100 H1200"/>
+        <path class="phrase" d="M40 90 C 180 10, 300 110, 430 50 S 700 20, 820 70 S 1060 100, 1170 30"/>
+      </svg>
+    </section>
+
+    <section class="section about" id="about" aria-labelledby="about-title">
+      <figure class="media about__media reveal curtain"><img src="https://images.unsplash.com/photo-1552422535-c45813c61732?auto=format&fit=crop&w=1000&h=1250&q=74" alt="ידיים מנגנות על פסנתר" loading="lazy" /></figure>
+      <div class="about__text">
+        <p class="mvt reveal"><span>II</span>המורה</p>
+        <h2 id="about-title" class="h2" data-split>מורה סבלני, <mark class="hl">בגובה העיניים.</mark></h2>
+        <p class="reveal">עדי מלמד פסנתר בשיעורים פרטיים במודיעין. ההורים והתלמידים שלו חוזרים שוב ושוב על אותן מילים: סבלנות, רגישות, ויכולת להתחבר לכל תלמיד בגובה העיניים.</p>
+        <p class="reveal">לצד הנגינה עצמה, עדי נותן כלים לנגינה נכונה, קריאת תווים ותאוריה. תלמידה שהתחילה אצלו בכיתה י׳ כותבת שבזכותו התחילה לקבל ציונים טובים בתאוריה.</p>
+        <ul class="ticks reveal">
+          <li>שיעורים פרטיים, אחד על אחד</li><li>ילדים, נוער ומבוגרים</li><li>קריאת תווים ותאוריה</li><li>אחים לומדים אצלו יחד</li>
+        </ul>
+        <div class="ctas reveal">
+          <a class="btn btn--wa" href="https://wa.me/972543040042" target="_blank" rel="noopener"><svg class="wa-ico" aria-hidden="true"><use href="#wa"/></svg>הודעה לעדי</a>
+          <a class="btn btn--line" href="https://www.instagram.com/sibonyzz/" target="_blank" rel="noopener">אינסטגרם <bdi dir="ltr">@sibonyzz</bdi></a>
+        </div>
       </div>
     </section>
 
-    <section class="section reviews" id="reviews" aria-labelledby="reviews-title">
-      <h2 id="reviews-title" class="h2 reveal">5.0 בגוגל, מ-28 ביקורות</h2>
-      <ul class="themes">
-        <li class="reveal"><span>רגישות</span>הורים כותבים על יחס רגיש ועל התאמה לכל ילדה, גם כששתי אחיות לומדות יחד.</li>
-        <li class="reveal"><span>סבלנות</span>תלמיד שלומד כבר יותר משנתיים כותב על שיטה מיוחדת ועל סבלנות.</li>
-        <li class="reveal"><span>מוטיבציה</span>הורים מספרים על ילדה שחוזרת מהשיעור שמחה ורוצה לנגן עוד.</li>
-      </ul>
-      <a class="gmore reveal" href="https://www.google.com/maps/place/?q=place_id:ChIJVx_rX6mB2WYRFFMReKqnBKY" target="_blank" rel="noopener">לקריאת הביקורות בגוגל</a>
+    <section class="section lessons" id="lessons" aria-labelledby="lessons-title">
+      <div class="head">
+        <div>
+          <p class="mvt reveal"><span>III</span>התוכנית</p>
+          <h2 id="lessons-title" class="h2" data-split>שיעור שמותאם למי <mark class="hl">שיושב ליד הפסנתר.</mark></h2>
+        </div>
+        <p class="lead reveal">ארבעה מסלולים, מורה אחד. כל תלמיד מקבל תוכנית משלו, וקצב שמתאים לו.</p>
+      </div>
+      <div class="stack lstack" data-stack>
+        <article class="stack__card lcard">
+          <div class="lcard__text">
+            <span class="lcard__no">Nº 1</span>
+            <h3>ילדים</h3>
+            <p>שיעורים נעימים ומהנים, עם הרבה סבלנות. הורים מספרים על ילד בן 6 שהתחיל, ועל אחותו בת ה-12 שראתה איך זה עובד והחליטה להצטרף.</p>
+            <q>״הבת שלי תמיד חוזרת משם שמחה ומלאה מוטיבציה.״</q>
+          </div>
+          <div class="lcard__img"><img src="https://images.unsplash.com/photo-1696522732406-065ef560da8c?auto=format&fit=crop&w=1100&h=900&q=74" alt="ילדה קטנה מנגנת בפסנתר עם מבוגרת" loading="lazy" /></div>
+        </article>
+        <article class="stack__card lcard">
+          <div class="lcard__text">
+            <span class="lcard__no">Nº 2</span>
+            <h3>נוער ובגרות</h3>
+            <p>מי שנתקע בתאוריה או בקריאת תווים מקבל הסבר סבלני ויצירתי, צעד אחרי צעד, עד שזה מתחבר.</p>
+            <q>״הוא היה האיש שהאיר לי את הדרך באותה תקופה.״</q>
+          </div>
+          <div class="lcard__img"><img src="https://images.unsplash.com/photo-1767426014115-3018b3701bcc?auto=format&fit=crop&w=1100&h=900&q=74" alt="דפי תווים על כן נגינה" loading="lazy" /></div>
+        </article>
+        <article class="stack__card lcard">
+          <div class="lcard__text">
+            <span class="lcard__no">Nº 3</span>
+            <h3>מבוגרים</h3>
+            <p>אף פעם לא מאוחר מדי. שיטת לימוד מסודרת, כלים לנגינה נכונה, ושיעור שמתקדם בקצב שלכם.</p>
+            <q>״אני לומד אצל עדי מעל לשנתיים. שיטת הלימוד שלו מיוחדת.״</q>
+          </div>
+          <div class="lcard__img"><img src="https://images.unsplash.com/photo-1513883049090-d0b7439799bf?auto=format&fit=crop&w=1100&h=900&q=74" alt="אדם מנגן בפסנתר" loading="lazy" /></div>
+        </article>
+        <article class="stack__card lcard">
+          <div class="lcard__text">
+            <span class="lcard__no">Nº 4</span>
+            <h3>תווים ותאוריה</h3>
+            <p>קריאת תווים, קצב והרמוניה, כחלק טבעי מהנגינה ולא כשיעור יבש. כך התלמיד מבין מה הוא מנגן, ולא רק זוכר.</p>
+            <q>״מורה מצוין ומקצועי שנותן כלים רבים לנגינה נכונה.״</q>
+          </div>
+          <div class="lcard__img"><img src="https://images.unsplash.com/photo-1781715607310-f402e5a9f64c?auto=format&fit=crop&w=1100&h=900&q=74" alt="ספר תווים פתוח" loading="lazy" /></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="gallery" data-gallery aria-labelledby="gallery-title">
+      <div class="gallery__pin">
+        <div class="gallery__head">
+          <div>
+            <p class="mvt reveal"><span>IV</span>בין הקלידים</p>
+            <h2 id="gallery-title" class="h2" data-split>הרגעים הקטנים שבונים נגן.</h2>
+          </div>
+        </div>
+        <div class="gallery__track">
+          <figure><img src="https://images.unsplash.com/photo-1765900817185-099bd262b814?auto=format&fit=crop&w=800&h=1000&q=72" alt="קלידי פסנתר כנף" loading="lazy" /><figcaption>הקלידים</figcaption></figure>
+          <figure><img src="https://images.unsplash.com/photo-1652181820522-cc76583c9950?auto=format&fit=crop&w=800&h=800&q=72" alt="ידיים מחזיקות תו" loading="lazy" /><figcaption>תו אחרי תו</figcaption></figure>
+          <figure><img src="https://images.unsplash.com/photo-1609965461134-00bb9e6589ed?auto=format&fit=crop&w=1000&h=750&q=72" alt="פסנתר כנף ליד חלון" loading="lazy" /><figcaption>האור של אחר הצהריים</figcaption></figure>
+          <figure><img src="https://images.unsplash.com/photo-1507838153414-b4b713384a76?auto=format&fit=crop&w=800&h=1000&q=72" alt="דף תווים" loading="lazy" /><figcaption>קריאת תווים</figcaption></figure>
+          <figure><img src="https://images.unsplash.com/photo-1774039889983-e7abe755832d?auto=format&fit=crop&w=800&h=800&q=72" alt="מטרונום" loading="lazy" /><figcaption>הקצב</figcaption></figure>
+          <figure><img src="https://images.unsplash.com/photo-1624088798012-7eabdb19cf90?auto=format&fit=crop&w=1000&h=750&q=72" alt="פסנתר כנף שחור על רצפת עץ" loading="lazy" /><figcaption>הבמה הראשונה</figcaption></figure>
+          <figure><img src="https://images.unsplash.com/photo-1514119412350-e174d90d280e?auto=format&fit=crop&w=800&h=1000&q=72" alt="תו מוזיקלי על פסנתר" loading="lazy" /><figcaption>המנגינה</figcaption></figure>
+          <figure><img src="https://images.unsplash.com/photo-1612016410921-264f6afed556?auto=format&fit=crop&w=800&h=800&q=72" alt="פסנתר עומד" loading="lazy" /><figcaption>האימון בבית</figcaption></figure>
+        </div>
+        <div class="gallery__bar"><span></span></div>
+      </div>
+    </section>
+
+    <section class="section" id="process" aria-labelledby="process-title">
+      <div class="head">
+        <div>
+          <p class="mvt reveal"><span>V</span>שיעור ראשון</p>
+          <h2 id="process-title" class="h2" data-split>מהודעה אחת לשיר הראשון.</h2>
+        </div>
+        <p class="lead reveal">לא צריך ניסיון קודם. מתחילים בשיחה קצרה, ובשיעור הראשון כבר מנגנים.</p>
+      </div>
+      <ol class="process">
+        <li class="reveal"><h3>הודעה קצרה</h3><p>כותבים לעדי בוואטסאפ או מתקשרים, ומספרים מי התלמיד ומה הוא רוצה לנגן.</p></li>
+        <li class="reveal"><h3>שיעור ניסיון</h3><p>מכירים, מנגנים קצת, ועדי מבין מאיפה מתחילים ובאיזה קצב.</p></li>
+        <li class="reveal"><h3>תוכנית אישית</h3><p>שירים, תרגילים ותאוריה, לפי הגיל, הרמה ומה שמדליק את התלמיד.</p></li>
+        <li class="reveal"><h3>מנגנים</h3><p>שיעור קבוע בשבוע, התקדמות שרואים, וביטחון שגדל עם כל שיר.</p></li>
+      </ol>
+    </section>
+
+    <section class="section reviews2" id="reviews" aria-labelledby="reviews-title">
+      <div class="reviews2__top">
+        <div class="score">
+          <span class="score__num" data-count="5.0">5.0</span>
+          <div class="score__meta">
+            <span class="stars" aria-label="5 מתוך 5 כוכבים">★★★★★</span>
+            <h2 id="reviews-title" class="h2" data-split>28 ביקורות בגוגל, כולן חמישה כוכבים.</h2>
+          </div>
+        </div>
+        <a class="gbadge" href="https://www.google.com/maps/place/?q=place_id:ChIJVx_rX6mB2WYRFFMReKqnBKY" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#4285F4" d="M22.6 12.2c0-.8-.1-1.5-.2-2.2H12v4.2h5.9a5 5 0 0 1-2.2 3.3v2.7h3.6c2.1-1.9 3.3-4.8 3.3-8z"/><path fill="#34A853" d="M12 23c3 0 5.5-1 7.3-2.7l-3.6-2.7c-1 .7-2.2 1.1-3.7 1.1-2.9 0-5.3-1.9-6.2-4.5H2.1v2.8A11 11 0 0 0 12 23z"/><path fill="#FBBC05" d="M5.8 14.2a6.6 6.6 0 0 1 0-4.3V7.1H2.1a11 11 0 0 0 0 9.9z"/><path fill="#EA4335" d="M12 5.4c1.6 0 3.1.6 4.2 1.7l3.2-3.2A11 11 0 0 0 2.1 7.1l3.7 2.8C6.7 7.3 9.1 5.4 12 5.4z"/></svg>כל הביקורות בגוגל</a>
+      </div>
+      <div class="rgrid">
+        <figure class="rcard rcard--feature tilt reveal"><span class="stars">★★★★★</span><blockquote>מזל שמצאנו את עדי! הוא מורה יוצא מן הכלל, מבין את צורך התלמידים שלו ומתחבר אליהם. הוא כל כך הצליח שלאחר שראינו אותו עובד עם הבן שלנו שהוא בן 6, גם בתנו בת ה־12 החליטה להתחיל שיעורים.</blockquote><figcaption class="rcard__who"><span class="rcard__av">S</span><span><strong lang="en">Shamshy Schlager</strong><small>ביקורת בגוגל</small></span></figcaption></figure>
+        <figure class="rcard tilt reveal"><span class="stars">★★★★★</span><blockquote>מורה מצוין לפסנתר לילד. סבלני, קשוב ויודע להתחבר לילד בגובה העיניים. השיעורים נעימים, מקצועיים ומהנים. רואים התקדמות אמיתית בנגינה ובביטחון. מומלץ ביותר!</blockquote><figcaption class="rcard__who"><span class="rcard__av">Y</span><span><strong lang="en">Yoni Ella</strong><small>ביקורת בגוגל</small></span></figcaption></figure>
+        <figure class="rcard tilt reveal"><span class="stars">★★★★★</span><blockquote>אני לומד אצל עדי מעל לשנתיים, הוא מורה מצוין, ומקצועי שנותן כלים רבים לנגינה נכונה. שיטת הלימוד שלו מיוחדת. הוא מעביר את השיעור בצורה נעימה והוא מאוד סבלני שזה חלק חשוב בעיני בבחירת מורה או מדריך. אני ממליץ עליו בחום.</blockquote><figcaption class="rcard__who"><span class="rcard__av">D</span><span><strong lang="en">dor tsabari</strong><small>ביקורת בגוגל</small></span></figcaption></figure>
+        <figure class="rcard tilt reveal"><span class="stars">★★★★★</span><blockquote>עם עדי התחלתי ללמוד בתחילת כיתה י, הייתי ממש גרועה בתיאורית המוזיקה ובכל הנושא של קריאת תווים והוא היה האיש שהאיר לי את הדרך באותה תקופה ובזכותו התחלתי לקבל ציונים טובים ולא נכשלים, אני ממליצה עליו מאוד, מורה סבלני ויצירתי ולא הפסיק להאמין בי לרגע...</blockquote><figcaption class="rcard__who"><span class="rcard__av">S</span><span><strong lang="en">Shira Eliyahu</strong><small>ביקורת בגוגל</small></span></figcaption></figure>
+        <figure class="rcard tilt reveal"><span class="stars">★★★★★</span><blockquote>עדי מורה בחסד. רגיש ומתאים עצמו לתלמיד/ה, משרה אווירה נעימה, חוויה מעשירה ומקצועיות מעולה. שתי הבנות שלי (בגילאי 7-11) למדו אצלו ונהנו מכל רגע ובעיקר מנגנות נפלא.</blockquote><figcaption class="rcard__who"><span class="rcard__av">L</span><span><strong lang="en">libat rappeport</strong><small>ביקורת בגוגל</small></span></figcaption></figure>
+        <figure class="rcard tilt reveal"><span class="stars">★★★★★</span><blockquote>הבת שלי לומדת נגינה בפסנתר בשיעורים פרטיים אצל עדי שהוא בחור מקסים ונעים הליכות. היא תמיד חוזרת משם שמחה ומלאה מוטיבציה, לאורך כל הדרך הוא מראה סבלנות, אדיבות וגישה חיובית... והיא באמת לומדת וקולטת מהר בזכותו. ממליצה בחום!</blockquote><figcaption class="rcard__who"><span class="rcard__av">S</span><span><strong lang="en">sahar Malul</strong><small>ביקורת בגוגל</small></span></figcaption></figure>
+        <figure class="rcard tilt reveal"><span class="stars">★★★★★</span><blockquote>עדי מורה מקסים, מלמד במקצועיות ובגובה העיניים. עם גישה נהדרת לילדים. הבת שלי מאד נהנתה ורכשה כישורי נגינה שעדיין מלווים אותה גם שנתיים אחרי. ממליצה בחום</blockquote><figcaption class="rcard__who"><span class="rcard__av">O</span><span><strong lang="en">oded rivel</strong><small>ביקורת בגוגל</small></span></figcaption></figure>
+        <figure class="rcard tilt reveal"><span class="stars">★★★★★</span><blockquote>עדי מורה מצוין, מקצועי, סבלני ותמיד מעודד. ממליצה לכל מי שרוצה ללמוד בצורה נעימה ויעילה.</blockquote><figcaption class="rcard__who"><span class="rcard__av">S</span><span><strong lang="en">Shira Golan</strong><small>ביקורת בגוגל</small></span></figcaption></figure>
+      </div>
+    </section>
+
+    <section class="section faq" id="faq" aria-labelledby="faq-title">
+      <div class="faq__head">
+        <p class="mvt reveal"><span>VI</span>שאלות</p>
+        <h2 id="faq-title" class="h2" data-split>מה שהורים שואלים לפני השיעור הראשון.</h2>
+      </div>
+      <div class="faq__list">
+        <details class="reveal" open><summary>מאיזה גיל אפשר להתחיל?</summary><div><p>בין התלמידים של עדי יש ילדים מגיל 6, בני נוער ומבוגרים. אם אתם לא בטוחים שהילד מוכן, שיעור ניסיון הוא הדרך הכי טובה לבדוק.</p></div></details>
+        <details class="reveal"><summary>צריך ניסיון קודם בנגינה?</summary><div><p>לא. מתחילים מהמקום שבו התלמיד נמצא, בין אם זו הפעם הראשונה ליד פסנתר ובין אם הוא כבר מנגן ורוצה להתקדם.</p></div></details>
+        <details class="reveal"><summary>איפה מתקיימים השיעורים?</summary><div><p>ברחוב עמק איילון 54 במודיעין. השיעורים פרטיים, תלמיד אחד בכל פעם.</p></div></details>
+        <details class="reveal"><summary>באילו ימים ושעות?</summary><div><p>ראשון עד חמישי, בין 12:00 ל-20:00. קובעים שעה קבועה שנוחה לכם.</p></div></details>
+        <details class="reveal"><summary>אפשר ללמוד גם תאוריה וקריאת תווים?</summary><div><p>כן. תאוריה וקריאת תווים הם חלק מהשיעור, וגם תלמידי תיכון שצריכים עזרה בתאוריה מגיעים בשביל זה.</p></div></details>
+        <details class="reveal"><summary>איך קובעים שיעור ניסיון?</summary><div><p>שולחים הודעה בוואטסאפ או מתקשרים ל-<bdi dir="ltr">054-304-0042</bdi>, ועדי חוזר אליכם לתאם.</p></div></details>
+      </div>
+    </section>
+
+    <section class="ctaband" data-zoom aria-labelledby="cta-title">
+      <img src="https://images.unsplash.com/photo-1520523839897-bd0b52f945a0?auto=format&fit=crop&w=2000&h=1200&q=72" alt="" loading="lazy" />
+      <p class="mvt mvt--light reveal"><span>VII</span>הדרן</p>
+      <h2 id="cta-title" class="h2" data-split>השיר הראשון מתחיל בהודעה אחת.</h2>
+      <p class="reveal">שיעור ניסיון במודיעין, ראשון עד חמישי. כתבו לעדי ונמצא יחד את השעה.</p>
+      <div class="ctas reveal">
+        <a class="btn btn--wa" href="https://wa.me/972543040042" target="_blank" rel="noopener" data-magnetic><svg class="wa-ico" aria-hidden="true"><use href="#wa"/></svg>הודעה בוואטסאפ</a>
+        <a class="btn btn--line" href="tel:+972543040042">התקשרו <bdi dir="ltr">054-304-0042</bdi></a>
+      </div>
     </section>
 
     <section class="section contact" id="contact" aria-labelledby="contact-title">
-      <h2 id="contact-title" class="h2 reveal">קובעים שיעור ניסיון</h2>
+      <p class="mvt reveal"><span>VIII</span>יצירת קשר</p>
+      <h2 id="contact-title" class="h2" data-split>קובעים שיעור ניסיון</h2>
       <a class="contact__phone reveal" href="tel:+972543040042"><bdi dir="ltr">054-304-0042</bdi></a>
       <dl class="facts reveal">
-        <div><dt>וואטסאפ</dt><dd><a href="https://wa.me/972543040042">שליחת הודעה</a></dd></div>
-        <div><dt>אינסטגרם</dt><dd><a href="https://www.instagram.com/sibonyzz/" target="_blank" rel="noopener"><bdi dir="ltr">@sibonyzz</bdi></a></dd></div>
+        <div><dt>וואטסאפ</dt><dd><a class="wa-link" href="https://wa.me/972543040042" target="_blank" rel="noopener"><svg class="wa-ico" aria-hidden="true"><use href="#wa"/></svg>שליחת הודעה</a></dd></div>
         <div><dt>כתובת</dt><dd>עמק איילון 54, מודיעין</dd></div>
+        <div><dt>שעות</dt><dd>ראשון עד חמישי, 12:00 עד 20:00</dd></div>
       </dl>
       <div class="map reveal"><iframe title="מפה: עדי סיבוני, עמק איילון 54 מודיעין" src="https://maps.google.com/maps?q=31.9027133,35.0114166&z=15&hl=iw&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></div>
     </section>
   </main>
 
-  <footer class="footer"><span>© עדי סיבוני, מורה לפסנתר, מודיעין</span><a href="#top">חזרה למעלה</a></footer>
+  <footer class="footer-wrap">
+    <div class="footer__xl" aria-hidden="true"><div class="word">עדי סיבוני</div></div>
+    <div class="footer__cols">
+      <div><h4>שיעורים</h4><a href="#lessons">התוכנית</a><a href="#process">שיעור ראשון</a><a href="#faq">שאלות נפוצות</a></div>
+      <div><h4>יצירת קשר</h4><a href="tel:+972543040042"><bdi dir="ltr">054-304-0042</bdi></a><a class="wa-link" href="https://wa.me/972543040042" target="_blank" rel="noopener"><svg class="wa-ico" aria-hidden="true"><use href="#wa"/></svg>וואטסאפ</a><a href="https://www.instagram.com/sibonyzz/" target="_blank" rel="noopener">אינסטגרם</a><span>עמק איילון 54, מודיעין</span></div>
+      <div><h4>עדי סיבוני</h4><span>© מורה לפסנתר, מודיעין</span><a href="#top">חזרה למעלה ↑</a></div>
+    </div>
+  </footer>
   <nav class="actionbar" aria-label="פעולות מהירות">
-    <a href="https://wa.me/972543040042">וואטסאפ</a>
-    <a href="tel:+972543040042">התקשרו</a>
+    <a href="tel:+972543040042">התקשרו לעדי</a>
   </nav>
 
   <script src="vendor/lenis.min.js"></script>
   <script src="js/hero.js?v=1"></script>
   <script src="js/kit.js?v=1"></script>
+  <script src="js/sections.js?v=1"></script>
+  <script src="js/fx.js?v=1"></script>
 </body>
 </html>

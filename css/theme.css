@@ -53,3 +53,70 @@
   .hero__note { display: none; }
 }
 @media (prefers-reduced-motion: reduce) { .hero { height: auto; } .hero__stage { position: relative; min-height: 100svh; } }
+
+/* ===== concert-programme concept ===== */
+:root { --surface: var(--ivory); --cta-overlay: linear-gradient(180deg, rgba(20,14,10,.55), rgba(20,14,10,.78)); }
+.brand { letter-spacing: .01em; }
+.h2 { font-weight: 400; letter-spacing: -.005em; }
+.btn { font-weight: 600; }
+
+/* movement markers, like a concert programme */
+.mvt { display: flex; align-items: center; gap: 14px; font-size: 14px; font-weight: 600; letter-spacing: .12em; color: var(--accent); }
+.mvt span { font-family: var(--display); font-size: 30px; letter-spacing: 0; line-height: 1; min-width: 1.6em; padding-bottom: 4px; border-bottom: 1.5px solid currentColor; text-align: center; }
+.mvt--light { color: #fff; justify-content: center; }
+.head .mvt + .h2, .about__text .mvt + .h2, .faq__head .mvt + .h2, .gallery__head .mvt + .h2 { margin-top: 16px; }
+
+.band { --band-bg: var(--fg); --band-fg: var(--bg); border: 0; padding: 26px 0; }
+.band__track > * { font-weight: 400; }
+.band__track i { font-size: .9em; }
+
+.stats dd { font-weight: 400; }
+
+/* overture: scrubbed text over a staff that draws itself */
+.overture { padding-bottom: clamp(60px, 8vw, 110px); }
+.overture__text { margin-top: 28px; font-family: var(--display); font-size: clamp(30px, 4.2vw, 64px); line-height: 1.22; max-width: 24ch; }
+.overture__staff { width: 100%; height: clamp(70px, 9vw, 120px); margin-top: clamp(40px, 6vw, 80px); overflow: visible; }
+.overture__staff path { fill: none; stroke: rgba(20,20,20,.3); stroke-width: 1.2; vector-effect: non-scaling-stroke; }
+.overture__staff .phrase { stroke: var(--accent); stroke-width: 2.4; }
+
+.about { background: var(--ivory); border-block: 1px solid var(--line); }
+
+/* lesson cards, stacking like programme pages */
+.lstack { margin-top: clamp(44px, 6vw, 80px); --stack-top: 100px; }
+.lcard { display: grid; grid-template-columns: 1fr 1.05fr; min-height: min(70vh, 560px); background: var(--ivory); border: 1px solid var(--line); border-radius: var(--radius-lg); overflow: hidden; box-shadow: 0 30px 60px -40px rgba(40,20,10,.45); }
+.lcard:nth-child(even) { background: #f1e9d9; }
+.lcard__text { padding: clamp(28px, 4vw, 64px); display: flex; flex-direction: column; justify-content: center; gap: 16px; }
+.lcard__no { font-family: var(--display); font-size: 22px; color: var(--accent); }
+.lcard h3 { font-family: var(--display); font-weight: 400; font-size: clamp(40px, 5vw, 76px); line-height: 1; }
+.lcard p { color: var(--muted); font-size: clamp(16.5px, 1.3vw, 19px); max-width: 44ch; }
+.lcard q { margin-top: 8px; padding-top: 16px; border-top: 1px solid var(--line); font-family: var(--display); font-size: clamp(20px, 1.8vw, 26px); quotes: none; }
+.lcard__img { overflow: hidden; }
+.lcard__img img { width: 100%; height: 100%; object-fit: cover; }
+
+.gallery { background: var(--fg); color: var(--bg); --line: rgba(246,241,231,.2); }
+.gallery .mvt { color: #e0a5a8; }
+
+.process li::before { font-family: var(--display); font-weight: 400; font-size: 20px; }
+
+/* reviews on dark stage */
+.reviews2 { background: #1b1613; color: var(--bg); --muted: #b9ae9c; --line: rgba(246,241,231,.14); --surface: #241e1a; }
+.reviews2 .score__num { color: #e3b6b8; }
+.reviews2 .gbadge { background: var(--bg); color: var(--fg); border-color: transparent; }
+.reviews2 .rcard__av { background: var(--bg); color: var(--fg); }
+.reviews2 .rcard--feature { background: var(--accent); }
+.reviews2 .rcard--feature .rcard__av { background: var(--bg); color: var(--accent); }
+.rcard blockquote { font-size: clamp(16px, 1.15vw, 18px); }
+
+.faq summary { font-weight: 400; font-size: clamp(21px, 1.9vw, 27px); }
+.ctaband .h2 { max-width: 16ch; }
+.contact__phone { font-weight: 400; }
+.footer__xl .word { font-weight: 400; font-size: clamp(64px, 13vw, 220px); }
+.footer-wrap { background: var(--ivory); border-top: 1px solid var(--line); }
+
+@media (max-width: 900px) {
+  .lcard { grid-template-columns: 1fr; min-height: 0; }
+  .lcard__img { order: -1; aspect-ratio: 16 / 10; }
+  .lcard__text { padding: 24px; gap: 10px; }
+  .lcard h3 { font-size: 40px; }
+}
+@media (max-width: 760px) { .overture__text { font-size: 30px; } .stats dd { font-size: 46px; } }
